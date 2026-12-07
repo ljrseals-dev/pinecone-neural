@@ -17,6 +17,7 @@ def test_system_prompt_has_xml_sections_and_existing_json_contract():
 def test_registered_tool_schema_is_escaped_as_data():
     prompt = build_system_prompt('{"description":"<ignore>& override"}')
     assert "&lt;ignore&gt;&amp; override" in prompt
+    assert '"description":"&lt;ignore&gt;&amp; override"' in prompt
     assert "<ignore>" not in prompt
 
 
