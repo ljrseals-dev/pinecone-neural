@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "gametechdev-texture-set-neural-compression-sample",
+  "name": "Intel Texture Set Neural Compression Sample",
+  "upstream": "https://github.com/GameTechDev/TextureSetNeuralCompressionSample",
+  "upstream_owner": "GameTechDev",
+  "upstream_archived": true,
+  "upstream_read_only": true,
+  "pinned_commit": "ecfdd22d815b8483775066746dbf549666167097",
+  "license": {
+    "source_code": "MIT",
+    "assets": "Per-folder licenses; inspect individually"
+  },
+  "runtime": {
+    "platform": "Windows",
+    "api": "Direct3D 12",
+    "language": "C++20",
+    "gpu_feature": "DirectX 12 Cooperative Vectors",
+    "executable": "dino_danger.exe"
+  },
+  "requirements": {
+    "visual_studio": "2022 or newer",
+    "cmake_documented": "3.8 or newer",
+    "directx_agility_sdk": "717 preview or later",
+    "directx_shader_compiler": "8.2502.8 or later"
+  },
+  "pinecone_role": "planning-and-provenance-only",
+  "execution_enabled": false,
+  "installation_status": "profile-staged-not-installed",
+  "validation": {
+    "dependency_download": "NOT RUN",
+    "build": "NOT RUN",
+    "gpu_runtime": "NOT RUN",
+    "host_install": "NOT RUN"
+  }
+}
