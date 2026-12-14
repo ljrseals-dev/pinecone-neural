@@ -65,6 +65,10 @@ The sample loads `mlp_*.bin` model-weight blobs and BC1 texture assets. Treat bi
 - Any future host-side installer must be a separately reviewed, explicit operator action with least privilege, isolated working directory, integrity verification, backups/rollback, bounded output/time, and a deny-by-default allowlist.
 - This profile alone does not constitute a completed installation, a security certification, or a successful build.
 
+## Current Intel SDK follow-up
+
+Intel now also publishes a separate, non-archived TSNC SDK at https://github.com/intel/tsnc. Its current README documents a Windows development setup with Visual Studio 2022, CMake 4.0+, and GPU drivers supporting Shader Model 6.10, plus recursive submodules and a CTest unit-test suite. This is a distinct SDK repository, not a silent replacement for the requested GameTechDev sample. Before choosing a long-term engine integration, compare its API, license/dependency inventory, shader/runtime requirements, and migration path against this pinned sample. No code from `intel/tsnc` is vendored by this profile.
+
 ## Validation record
 
 - Repository and source metadata inspected: yes.
